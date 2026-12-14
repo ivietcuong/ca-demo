@@ -3,15 +3,15 @@
 <img src="demo_blazor_wpf_uwp.png" alt="NuGet Downloads" />
 My first Project was a Silverlight application, we used Entity Framwork, Prism, WCF and Design Pattern. I always have been deeping my knowledge in Design Pattern and Softwarearchitect since. I used to develop with Prism, and EF, because the most Project were in WPF. For about three years I have not developed any thing with WPF. I've been working with Web application (Blazor-Server) and missing a little bit working with WPF.
 
-There are so much Changes, Improvement like .NET 6, .NET 7, Blazor, MAUI and DependencyInjection from Microsoft. I was wondering, how did it work without using Prism. (Prism suppports WPF, MAUI, Xamarin, but not Web application) and how did it work when I just used Libraries or Framework, which just come from Microsoft. That's why, I have made this Demo, just to see, how it works. 
+There are so many Changes, Improvement like .NET 6, .NET 7, Blazor, MAUI and Dependency Injection from Microsoft. I was wondering, how did it work without using Prism. (Prism supports WPF, MAUI, Xamarin, but not Web application) and how did it work when I just used Libraries or Framework, which just come from Microsoft. That's why, I have made this Demo, just to see, how it works. 
 
 #### Demo Core Layer holds the business model, which includes:
 - A Point class.
 - A Point repository.
 - A IPointService, to get Point-list from Repository.
-- A IMathSercive to calculate point list.
+- A IMathService to calculate point list.
  
-#### The Infrastructure projects contain the implementations of Repository (different imlemetations for json, xml or EF Core), of Service...etc.
+#### The Infrastructure projects contain the implementations of Repository (different implemetations for json, xml or EF Core), of Service...etc.
 #### The user interface layers are the entry point for the application (WPF, MAUI, Web)
 
 Applied Technologies: 
@@ -28,11 +28,11 @@ It is modular built. Json module and Xml module, each of them implements differe
 ### MAUI
 <span/><p><img src="demo_uwp.png" width="50%" height="50%" /> <img src="android.png" width="20%" height="20%" /></p>
 
-There is just one View for both Plattform Adroid, Windows. They are using the common Shared project, with the same Controls and the Logic's implementations.
+There is just one View for both Android Plattform, Windows. They are using the common Shared project, with the same Controls and the Logic's implementations.
 ## Blazor
 <span/><p><img src="blazors.jpeg" width="50%" height="50%" /></p>
 
-There are UI App and Share projects. The shared project holds the Controls, so it is reuseable. The UI is a Blazor Server, if it is nessessary, it can be extended with API app. 
+There are UI App and Share projects. The shared project holds the Controls, so it is reusable. The UI is a Blazor Server, if it is necessary, it can be extended with API app. 
 
 ## Conclusion
 
